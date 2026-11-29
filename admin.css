@@ -1,0 +1,22 @@
+/* Admin panel — Aurora violet theme (shares tokens from style.css) */
+.admin-body { margin: 0; font-family: 'DM Sans', sans-serif; }
+.admin-table { width: 100%; border-collapse: separate; border-spacing: 0; background: #fff; margin-top: 18px; border-radius: 20px; overflow: hidden; box-shadow: var(--sh-1); border: 1px solid #f0eaff; }
+.admin-table th, .admin-table td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--v100); font-size: .87rem; }
+.admin-table th { background: var(--v100); color: var(--v900); font-weight: 700; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+.admin-table tr:last-child td { border-bottom: 0; }
+.admin-table tr:hover td { background: var(--v50); }
+.admin-table .actions a { margin-right: 10px; font-size: .85rem; font-weight: 700; color: var(--v600); text-decoration: none; }
+.admin-table .actions a.delete, .admin-table a.delete { color: #be123c; }
+
+.admin-form { max-width: 540px; margin-top: 18px; padding: 28px; background: #fff; border: 1px solid #f0eaff; border-radius: 28px; box-shadow: var(--sh-1); }
+.admin-form label { display: block; margin-bottom: 14px; font-weight: 700; font-size: .82rem; color: var(--v800); }
+.admin-form input, .admin-form select, .admin-form textarea { width: 100%; margin-top: 6px; padding: 12px 14px; border: 2px solid var(--line); border-radius: 14px; background: #fff; font: 500 .95rem 'DM Sans', sans-serif; transition: border-color .15s, box-shadow .15s; }
+.admin-form input:focus, .admin-form select:focus, .admin-form textarea:focus { outline: none; border-color: var(--v500); box-shadow: 0 0 0 5px rgba(139,92,246,.16); }
+
+.stat-cards, .stat-grid { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 18px; }
+.stat-card { flex: 1 1 170px; min-width: 170px; padding: 24px; background: #fff; border-radius: 26px; border: 1px solid #f0eaff; box-shadow: var(--sh-1); position: relative; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.stat-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--grad); }
+.stat-card:hover { transform: translateY(-4px); box-shadow: var(--sh-2); }
+.stat-card h3, .stat-card .value { font: 800 1.8rem 'Outfit', sans-serif; margin: 0 0 4px; color: var(--v900); }
+.stat-card p, .stat-card .label { margin: 0; font-size: .82rem; color: var(--muted); }
+@media (max-width: 640px) { .stat-card { flex: 1 1 140px; min-width: 140px; } .admin-table { display: block; overflow-x: auto; white-space: nowrap; } }
